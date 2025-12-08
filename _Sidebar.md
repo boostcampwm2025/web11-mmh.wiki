@@ -1,3 +1,7 @@
+<ul>
+  <li>🏠 <a href="Home">Home</a></li>
+</ul>
+
 <details open>
   <summary><strong>📁 팀 규칙</strong></summary>
   <ul>

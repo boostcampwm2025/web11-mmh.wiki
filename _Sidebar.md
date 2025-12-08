@@ -11,3 +11,12 @@
     <li>⚙️ <a href="백엔드-코드-컨벤션">백엔드 코드 컨벤션</a></li>
   </ul>
 </details>
+
+<details open>
+  <summary><strong>📁 협업 기록</strong></summary>
+  <ul>
+    <li>📝 <a href="주간계획표">회의록</a></li> 
+    <li>⏱️ <a href="데일리스크럼">데일리스크럼</a></li> 
+  </ul>
+</details>
+

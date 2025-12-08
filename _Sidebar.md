@@ -3,7 +3,8 @@
 <details open>
   <summary><strong>📁 팀 규칙</strong></summary>
   <ul>
-    <li>🧭 <a href="그라운드룰">그라운드룰</a></li>
+    <li>🧭 <a href="주간계획표">주간 계획표</a></li>
+    <li>🤝 <a href="그라운드룰">그라운드룰</a></li>
     <li>🌿 <a href="Git-브랜칭-전략">Git 브랜칭 전략</a></li>
     <li>✍️ <a href="커밋-메시지-컨벤션">커밋 메시지 컨벤션</a></li>
     <li>🎨 <a href="프론트엔드-코드-컨벤션">프론트엔드 코드 컨벤션</a></li>

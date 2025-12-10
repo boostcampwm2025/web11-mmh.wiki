@@ -1,6 +1,14 @@
 <h3>🏠 <a href="Home">Home</a></h3>
 
 <details open>
+  <summary><strong>📁 서비스 기획 및 설계</strong></summary>
+  <ul>
+    <li>💡 <a href="서비스-기획서">서비스 기획서</a></li>
+    <li>🧱 <a href="서비스-아키텍처">서비스 아키텍처</a></li>
+  </ul>
+</details>
+
+<details open>
   <summary><strong>📁 팀 규칙</strong></summary>
   <ul>
     <li>🧭 <a href="주간계획표">주간 계획표</a></li>

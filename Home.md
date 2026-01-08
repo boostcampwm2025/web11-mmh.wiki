@@ -18,7 +18,7 @@
 ### 팀원
 
 
-|[<img src="https://github.com/AYEOOON.png" width="100px">](https://github.com/AYEOOON) | [<img src="https://github.com/kimjihyo.png" width="100px">](https://github.com/kimjihyo) |[<img src="https://github.com/dltnwjd308.png" width="100px">](https://github.com/dltnwjd308) |[<img src="https://github.com/rwaeng.png" width="100px">](https://github.com/rwaeng) | [<img src="https://github.com/swgivenghy.png" width="100px">](https://github.com/swgvenghy) |
+|[<img src="https://github.com/AYEOOON.png" width="100px">](https://github.com/AYEOOON) | [<img src="https://github.com/kimjihyo.png" width="100px">](https://github.com/kimjihyo) |[<img src="https://github.com/dltnwjd308.png" width="100px">](https://github.com/dltnwjd308) |[<img src="https://github.com/rwaeng.png" width="100px">](https://github.com/rwaeng) | [<img src="https://github.com/swgivenchy.png" width="100px">](https://github.com/swgivenchy) |
 | :-----: | :-----: | :-----: | :-----: | :-----: |
 | J050_김아연 | J073_김지효 | J192_이수정 | J252_조아령 | J272_최준호 |
 | 해리 | 조엘 | 조이 | 알로 | 루이 |

@@ -28,9 +28,15 @@
 </details>
 
 <details open>
+  <summary><strong>📁 기술문서</strong></summary>
+  <ul>
+    <li>📝 <a href="ADRs">ADRs</a></li> 
+  </ul>
+</details>
+
+<details open>
   <summary><strong>📁 피드백</strong></summary>
   <ul>
     <li>📝 <a href="시니어-리뷰어-기획-피드백">시니어 리뷰어 기획 피드백</a></li> 
   </ul>
 </details>
-

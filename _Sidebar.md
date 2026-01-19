@@ -40,3 +40,13 @@
     <li>📝 <a href="시니어-리뷰어-기획-피드백">시니어 리뷰어 기획 피드백</a></li> 
   </ul>
 </details>
+
+<details open>
+  <summary><strong>📁 발표자료</strong></summary>
+  <ul>
+    <li>📝 <a href="https://www.canva.com/design/DAG710TOadk/66Tstjy10lEwTnvT4sM-GQ/view?utm_content=DAG710TOadk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb82f152714">2주차 데모 발표 자료</a></li>
+    <li>📝 <a href="https://www.canva.com/design/DAG9yZ1Mr9c/6_S_hBhrufJX-huxY_Z5Qg/view?utm_content=DAG9yZ1Mr9c&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h3e8d4454e5">3주차 데모 발표 자료</a></li> 
+    <li>📝 <a href="https://www.canva.com/design/DAG-cYIas9U/p18pvTAk7Cz2_rmLNkrO4w/edit?utm_content=DAG-cYIas9U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">4주차 데모 발표 자료</a></li> 
+
+  </ul>
+</details>

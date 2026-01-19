@@ -23,7 +23,7 @@
   <summary><strong>📁 협업 기록</strong></summary>
   <ul>
     <li>📝 <a href="회의록">회의록</a></li> 
-    <li>⏱️ <a href="데일리스크럼">회고</a></li> 
+    <li>⏱️ <a href="회고">회고</a></li> 
   </ul>
 </details>
 

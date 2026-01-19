@@ -30,7 +30,10 @@
 <details open>
   <summary><strong>📁 기술문서</strong></summary>
   <ul>
-    <li>📝 <a href="ADRs">ADRs</a></li> 
+    <li>📝 <a href="ADRs">ADRs</a></li>
+    <li>📝 <a href="인프라-아키텍처">인프라 아키텍처</a></li> 
+    <li>📝 <a href="음성-파일-업로드-아키텍처">음성 파일 업로드 아키텍처</a></li> 
+    <li>📝 <a href="STT-변환-&-LLM-채점-요청-아키텍처"> STT 변환 & LLM 채점 요청 아키텍처</a></li> 
   </ul>
 </details>
 

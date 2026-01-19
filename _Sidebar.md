@@ -50,3 +50,10 @@
 
   </ul>
 </details>
+
+<details>
+  <summary><strong>📁 기타</strong></summary>
+  <ul>
+    <li>📝 <a href="환경변수-추가하는-방법">환경변수 추가하는 방법</a></li>
+  </ul>
+</details>

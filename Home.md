@@ -1,3 +1,5 @@
+![](https://github.com/user-attachments/assets/f4ee6cd3-3622-4f7c-b729-f842cb3a971d)
+
 ## 🧑‍🤝‍🧑 팀 소개
 
 팀 I5 입니다! I 성향 팀원 5명이 모였어요.

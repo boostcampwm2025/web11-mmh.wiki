@@ -8,3 +8,4 @@ ADRs
 |[ADR‐008 채점 결과 페이지 갱신 방법 ‐ Short Polling](https://github.com/boostcampwm2025/web11-MMH/wiki/ADR%E2%80%90008-%EC%B1%84%EC%A0%90-%EA%B2%B0%EA%B3%BC-%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B0%B1%EC%8B%A0-%EB%B0%A9%EB%B2%95-%E2%80%90-Short-Polling) | 알로 |
 |[ADR‐009 채점 결과 페이지 short polling 상세 구현 방법](https://github.com/boostcampwm2025/web11-MMH/wiki/ADR%E2%80%90009:-%EC%B1%84%EC%A0%90-%EA%B2%B0%EA%B3%BC-%ED%8E%98%EC%9D%B4%EC%A7%80-short-polling-%EC%83%81%EC%84%B8-%EA%B5%AC%ED%98%84-%EB%B0%A9%EB%B2%95) | 알로 |
 |[ADR‐010-그래프뷰-물리엔진-결정-과정](ADR‐010-그래프뷰-물리엔진-결정-과정-‐-Ruy) | 루이 |
+|[ADR‐015: Sentry를 활용한 프론트엔드 모니터링 도입](ADR‐015:-Sentry를-활용한-프론트엔드-모니터링-도입) | 루이 |

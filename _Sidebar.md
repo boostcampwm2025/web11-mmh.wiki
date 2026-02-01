@@ -24,6 +24,7 @@
   <ul>
     <li>📝 <a href="회의록">회의록</a></li> 
     <li>⏱️ <a href="회고">회고</a></li> 
+    <li>🐾 <a href="https://www.figma.com/board/wBqC3phpZgJyHm1siT6hTK/FigJam?node-id=0-1&p=f&t=CUkIpWBMU0g4yRNy-0">FigJam</a></li> 
   </ul>
 </details>
 

@@ -11,7 +11,7 @@ ADRs
 |[ADR-011 오디오 업로드 비동기화에 따른 PENDING 제출 허용 및 STT 트리거 멱등 처리](ADR-011) | 조엘 | Superceded |
 |[ADR-012 STT 실패 시 Submission 재시도 처리 전략](ADR‐012-STT-실패-시-Submission-재시도-처리-전략) | 알로 | Accepted |
 |[ADR-014 AI는 핵심 개념(50) + 얼마나 많이(20) + 논리(10) + 얼마나 깊게(20)에 따라 답변을 평가한다.](ADR‐014-AI는-핵심-개념(50)---얼마나-많이(20)---논리(10)---얼마나-깊게(20)에-따라-답변을-평가한다.) | 알로 | Accepted |
-|[ADR‐015 Sentry를 활용한 프론트엔드 모니터링 도입](https://github.com/boostcampwm2025/web11-MMH/wiki/ADR%E2%80%90015:-Sentry%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EC%9E%85) | 루이 | Accepted |
+|[ADR‐015 Sentry를 활용한 프론트엔드 모니터링 도입](ADR‐015:-Sentry를-활용한-프론트엔드-모니터링-도입) | 루이 | Accepted |
 |[ADR-016 실시간 오디오 파형 그래프 그리기](ADR-016) | 조엘 | Accepted |
 |[ADR-017 비동기 처리 타임아웃 처리 방식](ADR‐017-비동기-처리-타임아웃-처리-방식) | 알로 | Accepted |
 |[ADR-018 비동기 처리 타임아웃 배치의 실행 주기 결정](ADR‐018-비동기-처리-타임아웃-배치의-실행-주기-결정) | 알로 | Accepted |

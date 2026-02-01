@@ -49,7 +49,7 @@
     <li>📝 <a href="https://www.canva.com/design/DAG-cYIas9U/p18pvTAk7Cz2_rmLNkrO4w/edit?utm_content=DAG-cYIas9U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton">4주차 데모 발표 자료</a></li>
 <li>📝 <a href="https://www.canva.com/design/DAG-7bB1JSY/DlGRkwZoMpcIMPfZc5MfRA/view?utm_content=DAG-7bB1JSY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hdd514325af">오픈스테이지 발표 자료</a></li> 
  <li>📝 <a href="https://www.canva.com/design/DAG_Mdeg2XY/kYaiXJAMxXtYh3lc-kka1Q/view?utm_content=DA[%E2%80%A6]hare&utm_medium=link2&utm_source=uniquelinks&utlId=he352ad6f90">5주차 데모 발표 자료</a></li> 
-
+ <li>📝 <a href="https://www.canva.com/design/DAG_xqcm3J0/nwY3MCYLDipcSb6hPfX-DQ/view?utm_content=DAG_xqcm3J0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb62888a8ab">6주차 데모 발표 자료</a></li> 
   </ul>
 </details>
 

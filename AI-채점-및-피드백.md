@@ -926,7 +926,11 @@ node test-grading.mjs
         - 구현 공수 고려 필요
     - 점수 구간을 더 작게 나눌 건지, 숫자로 점수를 매기는 것이 의미 있을지
         
-        ![image.png](attachment:ee035e42-5736-43d6-a17e-465da86b9a42:image.png)
+        <img width="500" alt="image" src="https://github.com/user-attachments/assets/1007df57-fdd5-4393-86f1-73030952d8e1" />
         
         - 지금 점수를 35/20/0 이런 식으로 나누고 있는데 위와 같은 경우에서는 이걸 0점으로 처리를 해야하는 건지? 아니면 점수대를 더 나눠서 점수를 매길 수 있는 건지?
 - 프롬프트 간소화 혹은 토큰 사용 최적화
+
+## 검증 과정 기록 노션 링크
+- [1일차 테스트](https://www.notion.so/1-2cd8f02a9667800682b2c0fe6acf07a0?source=copy_link)
+- [2일차 테스트](https://www.notion.so/2-2cd8f02a966780deab6bfc7c4cd73ad0?source=copy_link)

@@ -4,7 +4,6 @@ ADRs
 |[ADR-001: 도메인 전문용어 정확도를 최우선으로 한 STT 장문 인식 파이프라인 채택](ADR‐001) | 조엘 | Accepted |
 |[ADR-002: 개인화 CS 학습 그래프뷰 구현 방식으로 Canvas 직접 구현 채택](ADR‐002) | 조엘 | Accepted |
 |[ADR-003 AI 채점 총점(score)을 answer_submissions에 저장한다](ADR‐003) | 조엘 | Accepted |
-
 |[ADR‐004 개인화된 스트릭 구현 방법 정리](ADR‐004-개인화된-스트릭-구현-방법-정리-‐-Ruy) | 루이 | Accepted |
 |[ADR-005 오디오 스트리밍 업로드 아키텍처](https://github.com/boostcampwm2025/web11-MMH/wiki/ADR%E2%80%90005-%EC%98%A4%EB%94%94%EC%98%A4-%EC%8A%A4%ED%8A%B8%EB%A6%AC%EB%B0%8D-%EC%97%85%EB%A1%9C%EB%93%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98) | 조엘 | Superseded |
 |[ADR‐006 채점 기능에서 점수 산출 ‐ LLM이 평가 기준대로 분류 서버에서 점수 계산](https://github.com/boostcampwm2025/web11-MMH/wiki/ADR%E2%80%90006-%EC%B1%84%EC%A0%90-%EA%B8%B0%EB%8A%A5%EC%97%90%EC%84%9C-%EC%A0%90%EC%88%98-%EC%82%B0%EC%B6%9C-%E2%80%90-LLM%EC%9D%B4-%ED%8F%89%EA%B0%80-%EA%B8%B0%EC%A4%80%EB%8C%80%EB%A1%9C-%EB%B6%84%EB%A5%98---%EC%84%9C%EB%B2%84%EC%97%90%EC%84%9C-%EC%A0%90%EC%88%98-%EA%B3%84%EC%82%B0) | 알로 | Accepted |

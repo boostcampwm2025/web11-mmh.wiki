@@ -245,6 +245,8 @@ UI가 과하게 흔들리지 않도록 조정했습니다.
 
 결과적으로 파형은 PCM의 원형이라기보다는, PCM 에너지를 시간 축 위에서 읽기 쉬운 막대 형태로 재구성한 결과가 됩니다.
 
+![speech](https://github.com/user-attachments/assets/483df25f-4420-4cdd-8b7f-9fb659160933)
+
 <br />
 
 ## 마치며

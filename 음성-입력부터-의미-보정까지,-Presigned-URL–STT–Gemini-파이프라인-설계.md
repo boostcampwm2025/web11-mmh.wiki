@@ -19,6 +19,14 @@
 
 즉, **STT 정확도와 사용자 반응성**을 동시에 고려해야 하는 기능이었습니다.
 
+```mermaid
+flowchart LR
+  User[사용자] --> Browser[브라우저 녹음]
+  Browser --> Upload[오디오 업로드]
+  Upload --> STT[STT 변환]
+  STT --> Score[체점/평가]
+```
+
 <br />
 
 ## 첫 번째 판단: STT는 실시간보다 정확도가 중요했습니다
@@ -32,6 +40,32 @@
 반면 장문 STT에 keyword boosting을 적용했을 때는 `request`, `response`, 포트 번호 등 의미 왜곡이 잦던 구간에서 상대적으로 안정적인 결과가 관측되었습니다.
 
 이 기능의 목적이 “말하는 즉시 텍스트를 보여주는 것”이 아니라 **의미가 보존된 텍스트를 기반으로 체점하는 것**이었기 때문에, STT 방식은 장문 인식을 전제로 설계하는 것이 더 적절하다고 판단했습니다.
+
+## WAV 용량을 줄이기 위해 44.1kHz → 16kHz로 변환했습니다
+
+웹에서 마이크 입력은 기본적으로 44.1kHz 또는 48kHz PCM 스트림으로 들어옵니다. 이 값을 그대로 WAV로 인코딩하면, 발화 길이에 비례해 파일 사이즈가 빠르게 커집니다.
+
+이번 기능에서는 녹음된 오디오를 네트워크로 전송해 STT에 사용해야 했고,
+사용을 고려 중인 STT 모델이 16kHz 입력을 요구한다는 제약도 있었습니다.
+
+그래서 오디오 처리 파이프라인 초기에 다음 결정을 내렸습니다.
+
+- 마이크 입력(44.1kHz / 48kHz)을 16kHz로 리샘플링
+- 이 16kHz PCM을 기준으로 WAV를 생성해 업로드
+
+이 선택으로:
+- WAV 파일 사이즈가 크게 줄어 네트워크 비용과 업로드 시간이 감소했고
+- 서버나 STT 단계에서 추가 리샘플링 없이 바로 사용 가능해졌으며
+- 오디오 파이프라인의 기준이 하나로 정리되었습니다.
+
+```mermaid
+flowchart LR
+  Mic[마이크 입력<br/>44.1kHz PCM] --> Resample[리샘플링]
+  Resample --> PCM16[16kHz PCM]
+  PCM16 --> WAV[WAV 생성]
+  WAV --> Upload[네트워크 전송]
+  Upload --> STT[STT 입력]
+```
 
 <br />
 
@@ -51,6 +85,19 @@ STT 방식이 장문 인식으로 정해지면서, 다음으로 남은 문제는
 - 업로드를 녹음 이후에 몰아서 하지 않아도 되었고
 - 체점 처리 시작까지의 지연을 줄일 수 있었으며
 - 향후 실시간 처리로 확장할 여지도 남아 있었습니다.
+
+```mermaid
+sequenceDiagram
+  participant Browser as 브라우저
+  participant Server as 서버
+  participant Storage as Object Storage
+
+  Browser->>Server: 오디오 청크 스트리밍
+  Server->>Server: 청크 병합 / 파일 생성
+  Server->>Storage: WAV 업로드
+  Server->>STT: 장문 STT 요청
+
+```
 
 <br />
 
@@ -96,6 +143,20 @@ Presigned URL 방식으로 전환하면서 구조는 다음과 같이 바뀌었�
     - Presigned URL 발급
     - 업로드 완료 여부 검증(HEAD 요청 등)
     - 업로드된 파일 메타데이터 관리 및 STT 트리거
+
+```mermaid
+sequenceDiagram
+  participant Browser as 브라우저
+  participant Server as 서버
+  participant Storage as Object Storage
+
+  Browser->>Server: Presigned URL 요청
+  Server->>Browser: Presigned URL 발급
+  Browser->>Storage: WAV 직접 업로드
+  Server->>Storage: 업로드 완료 검증(HEAD)
+  Server->>STT: STT 트리거
+
+```
 
 이 전환을 통해 기대했던 효과는 명확했습니다.
 

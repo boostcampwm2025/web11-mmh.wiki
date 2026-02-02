@@ -1,5 +1,3 @@
----
-
 ## [🏠](https://github.com/boostcampwm2025/web11-MMH/wiki)
 
 ---

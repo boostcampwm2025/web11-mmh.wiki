@@ -223,6 +223,8 @@ if (x + barWidthPx <0)break;
 
 결과적으로 파형은 “PCM의 원형”이 아니라, PCM 에너지를 시간 축 위에서 읽기 쉬운 막대 형태로 재구성한 결과물이 됩니다.
 
+![speech](https://github.com/user-attachments/assets/483df25f-4420-4cdd-8b7f-9fb659160933)
+
 <br />
 
 ## 마치며

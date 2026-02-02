@@ -9,24 +9,6 @@
 
 ---
 
-## 📁 팀 규칙
-
-- [[주간계획표]]
-- [[그라운드룰]]
-- [[Git 브랜칭 전략]]
-- [[커밋 메시지 컨벤션]]
-- [[코드 컨벤션]]
-
----
-
-## 📁 협업 기록
-
-- [[회의록]]
-- [[회고]]
-- [FigJam](https://www.figma.com/board/wBqC3phpZgJyHm1siT6hTK/FigJam?node-id=0-1&p=f&t=CUkIpWBMU0g4yRNy-0)
-
----
-
 ## 📁 기술적 경험
 
 - [[음성 입력부터 의미 보정까지, Presigned URL–STT–Gemini 파이프라인 설계]]
@@ -92,6 +74,24 @@
 - [오픈스테이지 발표 자료](https://www.canva.com/design/DAG-7bB1JSY/DlGRkwZoMpcIMPfZc5MfRA/view?utm_content=DAG-7bB1JSY&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hdd514325af)
 - [5주차 데모 발표 자료](https://www.canva.com/design/DAG_Mdeg2XY/kYaiXJAMxXtYh3lc-kka1Q/view?utm_content=DA[…]hare&utm_medium=link2&utm_source=uniquelinks&utlId=he352ad6f90)
 - [6주차 데모 발표 자료](https://www.canva.com/design/DAG_xqcm3J0/nwY3MCYLDipcSb6hPfX-DQ/view?utm_content=DAG_xqcm3J0&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb62888a8ab)
+
+---
+
+## 📁 팀 규칙
+
+- [[주간계획표]]
+- [[그라운드룰]]
+- [[Git 브랜칭 전략]]
+- [[커밋 메시지 컨벤션]]
+- [[코드 컨벤션]]
+
+---
+
+## 📁 협업 기록
+
+- [[회의록]]
+- [[회고]]
+- [FigJam](https://www.figma.com/board/wBqC3phpZgJyHm1siT6hTK/FigJam?node-id=0-1&p=f&t=CUkIpWBMU0g4yRNy-0)
 
 ---
 

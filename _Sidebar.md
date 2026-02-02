@@ -1,4 +1,4 @@
-## [🏠](https://github.com/boostcampwm2025/web11-MMH/wiki)
+## [🏠 위키 홈](https://github.com/boostcampwm2025/web11-MMH/wiki)
 
 ---
 

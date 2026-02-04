@@ -17,9 +17,23 @@ CS 관련 질문을 반복적으로 학습하다 보면 다양한 키워드가 �
 
 D3.js와 Canvas 기반 직접 구현 방법 두 가지를 후보군으로 정하고 각종 측정을 하며 실험을 진행하였습니다.
 
-프로젝트의 그래프뷰에서 핵심 요구는 “그래프가 커져도 부드러운 인터렉션”인데 실험 과정에서 Canvas 구현이 D3보다 프레임 안정성이 좋다는 결론을 내렸습니다. 
+프로젝트의 그래프뷰에서 핵심 요구는 “그래프가 커져도 부드러운 인터렉션”입니다.
+Chrome 개발자도구의 Performance 탭에서 프레임 측정을 했을 때 D3 라이브러리의 초기 로딩 성능 및 마우스 드래그 성능이 Canvas로 직접 구현을 하였을 때보다 측정 지표가 좋게 나타났습니다. 또한 육안으로 보기에도 Canvas 직접 구현 방식이 더 부드러워보이는 느낌을 받았습니다.
+따라서 위와 같은 실험을 통해 Canvas 구현이 D3보다 프레임 안정성이 좋다는 결론을 내리게 되었습니다.
 
-이에 따라 렌더링 성능과 인터렉션 안정성을 최우선 기준으로 삼아, Canvas 기반 직접 구현 방식을 채택하는 ADR을 작성하였습니다. [[ADR-002: 개인화 CS 학습 그래프뷰 구현 방식으로 Canvas 직접 구현 채택](https://github.com/boostcampwm2025/web11-MMH/wiki/ADR%E2%80%90002)](https://github.com/boostcampwm2025/web11-MMH/wiki/ADR%E2%80%90002)
+- D3 라이브러리 초기 로딩 성능
+<img width="1244" height="638" alt="image" src="https://github.com/user-attachments/assets/bbac555f-e5fa-4d7b-ab66-a13b9b1448e7" />
+
+- D3 마우스 드래그 성능
+<img width="1280" height="618" alt="image" src="https://github.com/user-attachments/assets/038b25ee-8803-4f01-85aa-1ca0eaabe465" />
+
+- canvas 직접 구현 초기 로딩 성능
+<img width="1312" height="612" alt="image" src="https://github.com/user-attachments/assets/51c1221c-9ec7-4b14-8141-df814e017371" />
+
+- canvas 마우스 드래그시 성능
+<img width="1256" height="578" alt="image" src="https://github.com/user-attachments/assets/885adffa-496b-464e-be95-c826f5737781" />
+
+이에 따라 렌더링 성능과 인터렉션 안정성을 최우선 기준으로 삼아, Canvas 기반 직접 구현 방식을 채택하는 ADR을 작성하였습니다. [ADR-002: 개인화 CS 학습 그래프뷰 구현 방식으로 Canvas 직접 구현 채택](https://github.com/boostcampwm2025/web11-MMH/wiki/ADR%E2%80%90002)
 
 위 ADR 문서를 기반으로 실제 구현을 맡아 진행하였습니다.
 

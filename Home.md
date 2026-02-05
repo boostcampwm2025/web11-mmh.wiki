@@ -1,4 +1,4 @@
-![](https://github.com/user-attachments/assets/f4ee6cd3-3622-4f7c-b729-f842cb3a971d)
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2b84b465-d1d4-4b38-b365-7dbdfe5f07c8" />
 
 ## 🧑‍🤝‍🧑 팀 소개
 

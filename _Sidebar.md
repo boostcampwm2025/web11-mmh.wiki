@@ -92,6 +92,7 @@
 - [[회의록]]
 - [[회고]]
 - [FigJam](https://www.figma.com/board/wBqC3phpZgJyHm1siT6hTK/FigJam?node-id=0-1&p=f&t=CUkIpWBMU0g4yRNy-0)
+- [Notion](https://www.notion.so/HOME-2c38f02a9667801cabf1fc5f3121283a)
 
 ---
 
